@@ -138,7 +138,7 @@ function renderOverviewPage(): string {
           </p>
           <div class="cs-btn-row">
             <a href="${esc(STUDIO_ASSETS.downloadSetupUrl)}" class="cs-btn cs-btn-primary">
-              <span>Download Signed v1.0.0 Setup.exe (Auto-Detects CPU)</span><span aria-hidden="true">→</span>
+              <span>Download Signed v0.1.0 Setup.exe (Auto-Detects CPU)</span><span aria-hidden="true">→</span>
             </a>
             <a href="${esc(toMountedHref('/enterprise'))}" data-local-nav="true" class="cs-btn cs-btn-secondary">
               <span>Enterprise MSI &amp; GPO Specs</span><span aria-hidden="true">→</span>
@@ -211,7 +211,7 @@ function renderOverviewPage(): string {
         <div class="cs-section-head">
           <h2 id="box-edition-heading">Part of the RaggieSoft Studio Workstation Lineup</h2>
           <p>
-            Packaged and Dual-Layer Authenticode-signed using sibling <a href="/installer-studio">RaggieSoft Installer Studio v0.5.0</a>
+            Packaged and Dual-Layer Authenticode-signed using sibling <a href="/installer-studio">RaggieSoft Installer Studio v0.1.0</a>
             for managed Windows 11 Pro <code>x64</code> and native <code>ARM64</code> workstations.
           </p>
         </div>
@@ -222,7 +222,7 @@ function renderOverviewPage(): string {
             height="960"
             loading="lazy"
             style="display: block; width: 100%; height: auto;"
-            alt="3D boxed software render of RaggieSoft Accessibility Studio v1.0.0 — Audit, Diff and Refactor WCAG 2.2 at Source Level."
+            alt="3D boxed software render of RaggieSoft Accessibility Studio v0.1.0 — Audit, Diff and Refactor WCAG 2.2 at Source Level."
           />
         </figure>
       </div>
@@ -697,7 +697,7 @@ export function renderRoute(rawPath: string): { html: string; normalizedPath: st
             <h3>RaggieSoft Studio &amp; Governance</h3>
             <ul>
               <li><a href="/">RaggieSoft Studio Suite Overview</a></li>
-              <li><a href="/installer-studio">RaggieSoft Installer Studio (v0.5.0)</a></li>
+              <li><a href="/installer-studio">RaggieSoft Installer Studio (v0.1.0)</a></li>
               <li><a href="/launcher-studio">RaggieSoft Launcher Studio</a></li>
               <li><a href="/showcase-studio">RaggieSoft Showcase Studio</a></li>
               <li><a href="${esc(STUDIO_ASSETS.githubRepoUrl)}">GitHub Source Repository</a></li>

@@ -9,7 +9,7 @@
  *     Centralizes every commercial B2B product specification, SEO `<title>` /
  *     `<meta description>` pair, built-in WCAG 2.2 & Revised Section 508 Web
  *     rule descriptor, Enterprise MSI / GPO property row, and CLI pipeline flag
- *     for **RaggieSoft Accessibility Studio (Enterprise Edition v1.0)**.
+ *     for **RaggieSoft Accessibility Studio (Enterprise Edition v0.1.0)**.
  *
  *   Strict Product & Brand Guardrails Enforced Here:
  *     1. Every SEO `<title>` is verified `<= 60` characters and every
@@ -60,9 +60,9 @@ export const STUDIO_ASSETS = {
   boxPortraitUrl: 'https://assets.raggiesoft.com/raggiesoft-studio/boxes/box-accessibility-studio.png',
   githubRepoUrl: 'https://github.com/raggiesoft/accessibility-studio',
   downloadSetupUrl:
-    'https://assets.raggiesoft.com/desktop-apps/windows/apps/accessibility-studio/raggiesoft-accessibility-studio-setup.exe',
+    'https://assets.raggiesoft.com/desktop-apps/windows/apps/accessibility-studio/releases/v0.1.0/raggiesoft-accessibility-studio-v0.1.0-setup.exe',
   downloadOfflineUrl:
-    'https://assets.raggiesoft.com/desktop-apps/windows/apps/accessibility-studio/raggiesoft-accessibility-studio-offline-setup.exe'
+    'https://assets.raggiesoft.com/desktop-apps/windows/apps/accessibility-studio/releases/v0.1.0/raggiesoft-accessibility-studio-v0.1.0-offline-setup.exe'
 } as const;
 
 export const STUDIO_ROUTES: readonly StudioRouteMeta[] = [

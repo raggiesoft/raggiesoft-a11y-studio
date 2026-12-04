@@ -36,7 +36,7 @@ const MOUNT_PREFIX = '/accessibility-studio';
 const STUDIO_CANONICAL_BASE = `${SITE_ORIGIN}${MOUNT_PREFIX}`;
 const OG_IMAGE = 'https://assets.raggiesoft.com/raggiesoft-studio/boxes/og-accessibility-studio.jpg';
 const OG_IMAGE_ALT =
-  '3D boxed software showcase of RaggieSoft Accessibility Studio v1.0.0 — Enterprise WCAG 2.2 AA and Section 508 Workstation IDE and SARIF 2.1.0 CLI';
+  '3D boxed software showcase of RaggieSoft Accessibility Studio v0.1.0 — Enterprise WCAG 2.2 AA and Section 508 Workstation IDE and SARIF 2.1.0 CLI';
 const FAVICON_SVG = 'https://assets.raggiesoft.com/raggiesoft-a11y-studio/images/studio-logo.svg';
 const INDEXNOW_KEY = '726167676965736f6674696e6465786e';
 
@@ -68,7 +68,7 @@ function buildSeoHead({ seoTitle, seoDescription, canonicalUrl, noindex = false 
         image: OG_IMAGE,
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Windows 11 (x64, ARM64)',
-        softwareVersion: '1.0.0',
+        softwareVersion: '0.1.0',
         license: 'https://opensource.org/licenses/MIT',
         author: {
           '@type': 'Person',
