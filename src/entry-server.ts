@@ -211,7 +211,7 @@ function renderOverviewPage(): string {
         <div class="cs-section-head">
           <h2 id="box-edition-heading">Part of the RaggieSoft Studio Workstation Lineup</h2>
           <p>
-            Packaged and Dual-Layer Authenticode-signed using sibling <a href="/installer-studio">RaggieSoft Installer Studio v0.1.0</a>
+            Packaged and Dual-Layer Authenticode-signed using sibling <a href="/delivery-studio">RaggieSoft Delivery Studio</a>
             for managed Windows 11 Pro <code>x64</code> and native <code>ARM64</code> workstations.
           </p>
         </div>
@@ -697,9 +697,9 @@ export function renderRoute(rawPath: string): { html: string; normalizedPath: st
             <h3>RaggieSoft Studio &amp; Governance</h3>
             <ul>
               <li><a href="/">RaggieSoft Studio Suite Overview</a></li>
-              <li><a href="/installer-studio">RaggieSoft Installer Studio (v0.1.0)</a></li>
-              <li><a href="/launcher-studio">RaggieSoft Launcher Studio</a></li>
-              <li><a href="/showcase-studio">RaggieSoft Showcase Studio</a></li>
+              <li><a href="/delivery-studio">RaggieSoft Delivery Studio</a></li>
+              <li><a href="/help-studio">RaggieSoft Help Studio</a></li>
+              <li><a href="/document-studio">RaggieSoft Document Studio</a></li>
               <li><a href="${esc(STUDIO_ASSETS.githubRepoUrl)}">GitHub Source Repository</a></li>
               <li><a href="https://raggiesoft.com">RaggieSoft Front Door</a></li>
               <li><a href="https://launcher.raggiesoft.com">RaggieSoft Launcher</a></li>
